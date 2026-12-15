@@ -2,6 +2,7 @@
 
 <html lang="pt-BR">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -32,13 +33,15 @@
 <link href="./assets/favicons/apple-icon-144x144.png" rel="apple-touch-icon" sizes="144x144"/>
 <link href="./assets/favicons/apple-icon-152x152.png" rel="apple-touch-icon" sizes="152x152"/>
 <link href="./assets/favicons/apple-icon-180x180.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="./assets/favicons//android-icon-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="./assets/favicons/android-icon-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="./assets/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="./assets/favicons/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png"/>
 <link href="./assets/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="./assets/favicons/favicon.ico" rel="icon" sizes="any"/>
 <link href="./assets/favicons/manifest.json" rel="manifest"/>
+<meta content="./assets/favicons/browserconfig.xml" name="msapplication-config"/>
 <meta content="#00ff9c" name="msapplication-TileColor"/>
-<meta content="./assets/favicons//ms-icon-144x144.webp" name="msapplication-TileImage"/>
+<meta content="./assets/favicons/ms-icon-144x144.png" name="msapplication-TileImage"/>
 <meta content="#00ff9c" name="theme-color"/>
 <link href="css/styles.css" rel="stylesheet">
 <link href="css/media.css" rel="stylesheet">
@@ -47,6 +50,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Leandro Moreira","url":"https://tiomalandrex.github.io/","sameAs":["https://github.com/tiomalandrex"],"knowsAbout":["Infraestrutura","Automação","Observabilidade","Docker","Linux","Redes","Monitoramento","Grafana","InfluxDB","Zabbix","Mikrotik"]}</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
 <div class="container">
 
   <!-- ======= DESKTOP NAV ======= -->
@@ -56,7 +60,7 @@
         <span class="text-primary">&lt;/</span><span class="link-logo">Leandro Moreira</span><span class="text-primary">&gt;</span>
       </a>
     </div>
-    <nav id="menu">
+    <nav id="menu" aria-label="Menu principal">
       <ul>
         <li><a href="#about">Sobre</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -73,12 +77,13 @@
     <div class="logo">
       <span class="text-primary">&lt;/</span><span>Leandro<span class="text-primary">&gt;</span></span>
     </div>
-    <nav id="menu-mobile">
+    <nav id="menu-mobile" aria-label="Menu principal">
       <div id="menuToggle">
-        <input type="checkbox"/>
-        <span></span>
-        <span></span>
-        <span></span>
+        <button type="button" id="menuButton" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-content">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
         <ul id="menu-content">
           <li><a href="#about">Sobre</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -91,10 +96,13 @@
     </nav>
   </header>
 
+  <main id="main" tabindex="-1">
+
   <!-- ======= HERO ======= -->
   <section id="inicio">
     <div id="apresentation">
-      <span id="type-name"></span>
+      <span id="type-name" aria-hidden="true"></span>
+      <span class="sr-only">Infraestrutura, automação e observabilidade</span>
       <h1>Leandro Moreira</h1>
       <p>Infraestrutura, automação e observabilidade — montando ambientes confiáveis com Linux, Docker, redes e monitoramento. Apaixonado por homelab, self-hosted e servidores de jogos.</p>
       <div class="hero-actions">
@@ -109,7 +117,7 @@
   <section id="about">
     <div class="about-header reveal">
       <h2>
-        <div class="square"><div class="square-intern"></div></div>
+        <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
         Sobre
       </h2>
     </div>
@@ -119,7 +127,7 @@
         <h3>Leandro Moreira</h3>
         <span class="role-tag">Infra &amp; Automação</span>
         <div id="social-icons">
-          <a href="mailto:tiomalandro250@gmail.com" rel="noopener noreferrer" target="_blank" title="Email">
+          <a href="mailto:tiomalandro250@gmail.com" title="Email">
             <img alt="Email" class="icon" src="assets/icons/email.svg"/>
           </a>
           <a href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank" title="GitHub">
@@ -156,32 +164,32 @@
   <!-- ======= SKILLS ======= -->
   <section id="skills">
     <h2 class="reveal">
-      <div class="square"><div class="square-intern"></div></div>
+      <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
       Skills
     </h2>
     <div id="type-skills" class="reveal-stagger">
-      <div class="skill"><span class="name">Linux</span><img alt="Linux" loading="lazy" src="https://api.iconify.design/logos:linux-tux.svg"/></div>
-      <div class="skill"><span class="name">Docker</span><img alt="Docker" loading="lazy" src="https://api.iconify.design/logos:docker-icon.svg"/></div>
-      <div class="skill"><span class="name">Compose</span><img alt="Docker Compose" loading="lazy" src="https://api.iconify.design/logos:docker-icon.svg"/></div>
-      <div class="skill"><span class="name">Grafana</span><img alt="Grafana" loading="lazy" src="https://api.iconify.design/logos:grafana.svg"/></div>
-      <div class="skill"><span class="name">Zabbix</span><img alt="Zabbix" loading="lazy" src="https://api.iconify.design/simple-icons:zabbix.svg?color=cc0000"/></div>
-      <div class="skill"><span class="name">Mikrotik</span><img alt="Mikrotik" loading="lazy" src="https://api.iconify.design/simple-icons:mikrotik.svg?color=00ff9c"/></div>
-      <div class="skill"><span class="name">JavaScript</span><img alt="JavaScript" loading="lazy" src="https://api.iconify.design/logos:javascript.svg"/></div>
-      <div class="skill"><span class="name">Node.js</span><img alt="Node.js" loading="lazy" src="https://api.iconify.design/logos:nodejs-icon.svg"/></div>
-      <div class="skill"><span class="name">Python</span><img alt="Python" loading="lazy" src="https://api.iconify.design/logos:python.svg"/></div>
-      <div class="skill"><span class="name">HTML5</span><img alt="HTML5" loading="lazy" src="https://api.iconify.design/logos:html-5.svg"/></div>
-      <div class="skill"><span class="name">CSS3</span><img alt="CSS3" loading="lazy" src="https://api.iconify.design/logos:css-3.svg"/></div>
-      <div class="skill"><span class="name">PostgreSQL</span><img alt="PostgreSQL" loading="lazy" src="https://api.iconify.design/logos:postgresql.svg"/></div>
-      <div class="skill"><span class="name">SQLite</span><img alt="SQLite" loading="lazy" src="https://api.iconify.design/logos:sqlite.svg"/></div>
-      <div class="skill"><span class="name">Discord.js</span><img alt="Discord" loading="lazy" src="https://api.iconify.design/logos:discord-icon.svg"/></div>
-      <div class="skill"><span class="name">Lua</span><img alt="Lua" loading="lazy" src="https://api.iconify.design/logos:lua.svg"/></div>
+      <div class="skill"><span class="name">Linux</span><img alt="" loading="lazy" src="assets/icons/skills/linux.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Docker</span><img alt="" loading="lazy" src="assets/icons/skills/docker.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Compose</span><img alt="" loading="lazy" src="assets/icons/skills/docker.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Grafana</span><img alt="" loading="lazy" src="assets/icons/skills/grafana.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Zabbix</span><img alt="" loading="lazy" src="assets/icons/skills/zabbix.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Mikrotik</span><img alt="" loading="lazy" src="assets/icons/skills/mikrotik.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">JavaScript</span><img alt="" loading="lazy" src="assets/icons/skills/javascript.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Node.js</span><img alt="" loading="lazy" src="assets/icons/skills/nodejs.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Python</span><img alt="" loading="lazy" src="assets/icons/skills/python.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">HTML5</span><img alt="" loading="lazy" src="assets/icons/skills/html5.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">CSS3</span><img alt="" loading="lazy" src="assets/icons/skills/css3.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">PostgreSQL</span><img alt="" loading="lazy" src="assets/icons/skills/postgresql.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">SQLite</span><img alt="" loading="lazy" src="assets/icons/skills/sqlite.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Discord.js</span><img alt="" loading="lazy" src="assets/icons/skills/discord.svg" width="42" height="42"/></div>
+      <div class="skill"><span class="name">Lua</span><img alt="" loading="lazy" src="assets/icons/skills/lua.svg" width="42" height="42"/></div>
     </div>
   </section>
 
   <!-- ======= HOMELAB ======= -->
   <section id="homelab">
     <h2 class="reveal">
-      <div class="square"><div class="square-intern"></div></div>
+      <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
       Homelab / Self-hosted
     </h2>
     <div id="homelab-wrap" class="reveal-stagger">
@@ -207,7 +215,7 @@
   <!-- ======= GAMING ======= -->
   <section id="gaming">
     <h2 class="reveal">
-      <div class="square gaming-square"><div class="square-intern gaming-intern"></div></div>
+      <span class="square gaming-square" aria-hidden="true"><span class="square-intern gaming-intern"></span></span>
       Jogos &amp; Servidores
     </h2>
     <p class="gaming-intro reveal">Administro e mantenho servidores dedicados de jogos para comunidades online — com automação, backups e bots Discord para integração total.</p>
@@ -299,7 +307,7 @@
   <!-- ======= PORTFOLIO ======= -->
   <section id="port">
     <h2 class="reveal">
-      <div class="square"><div class="square-intern"></div></div>
+      <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
       Portfolio
     </h2>
     <div id="jobs" class="reveal-stagger">
@@ -320,7 +328,7 @@
               <span class="tech">Docker</span><span class="tech">Grafana</span><span class="tech">InfluxDB</span><span class="tech">Telegraf</span><span class="tech">SNMP</span>
             </div>
             <div class="btn-access">
-              <a class="access-button" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
+              <a class="access-button" aria-label="Ver Observability Stack no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
             </div>
           </div>
         </div>
@@ -342,7 +350,7 @@
               <span class="tech">Mikrotik</span><span class="tech">SNMP</span><span class="tech">Telegraf</span><span class="tech">Grafana</span>
             </div>
             <div class="btn-access">
-              <a class="access-button" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
+              <a class="access-button" aria-label="Ver Mikrotik Monitoring no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
             </div>
           </div>
         </div>
@@ -364,7 +372,7 @@
               <span class="tech">Zabbix</span><span class="tech">PostgreSQL</span><span class="tech">Docker</span><span class="tech">Linux</span>
             </div>
             <div class="btn-access">
-              <a class="access-button" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
+              <a class="access-button" aria-label="Ver Zabbix + PostgreSQL no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
             </div>
           </div>
         </div>
@@ -386,7 +394,7 @@
               <span class="tech">Docker</span><span class="tech">GLPI</span><span class="tech">Linux</span>
             </div>
             <div class="btn-access">
-              <a class="access-button" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
+              <a class="access-button" aria-label="Ver GLPI in Docker no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
             </div>
           </div>
         </div>
@@ -408,7 +416,7 @@
               <span class="tech">Linux</span><span class="tech">Docker</span><span class="tech">Automation</span><span class="tech">Lua</span>
             </div>
             <div class="btn-access">
-              <a class="access-button" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
+              <a class="access-button" aria-label="Ver Game Servers no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
             </div>
           </div>
         </div>
@@ -430,7 +438,7 @@
               <span class="tech">Node.js</span><span class="tech">Discord.js</span><span class="tech">SQLite</span><span class="tech">Express</span>
             </div>
             <div class="btn-access">
-              <a class="access-button" href="https://github.com/TioMalandrex/Bot-The-Isle-Evrima" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
+              <a class="access-button" aria-label="Ver Bot — The Isle Evrima no GitHub" href="https://github.com/TioMalandrex/Bot-The-Isle-Evrima" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
             </div>
           </div>
         </div>
@@ -452,7 +460,7 @@
               <span class="tech">Python</span><span class="tech">discord.py</span><span class="tech">Discord</span>
             </div>
             <div class="btn-access">
-              <a class="access-button" href="https://github.com/TioMalandrex/deadside-discord-bot" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
+              <a class="access-button" aria-label="Ver Deadside Discord Bot no GitHub" href="https://github.com/TioMalandrex/deadside-discord-bot" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
             </div>
           </div>
         </div>
@@ -464,25 +472,27 @@
   <!-- ======= CONTACT ======= -->
   <section id="contact">
     <h2 class="reveal">
-      <div class="square"><div class="square-intern"></div></div>
+      <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
       Contato
     </h2>
     <p class="reveal">Sinta-se à vontade para entrar em contato comigo. Estou disponível para conversar sobre projetos, colaborações e oportunidades.</p>
     <div class="info-contact reveal-stagger">
       <div class="type-contact">
-        <img alt="Telegram" src="assets/icons/telegram.svg"/>
+        <img alt="" width="26" height="26" src="assets/icons/telegram.svg"/>
         <a href="https://t.me/tiomalandro" rel="noopener noreferrer" target="_blank">@tiomalandro</a>
       </div>
       <div class="type-contact">
-        <img alt="GitHub" src="assets/icons/github.svg"/>
+        <img alt="" width="26" height="26" src="assets/icons/github.svg"/>
         <a href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">github.com/tiomalandrex</a>
       </div>
       <div class="type-contact">
-        <img alt="Email" src="assets/icons/email.svg"/>
-        <a href="mailto:tiomalandro250@gmail.com" rel="noopener noreferrer" target="_blank">tiomalandro250@gmail.com</a>
+        <img alt="" width="26" height="26" src="assets/icons/email.svg"/>
+        <a href="mailto:tiomalandro250@gmail.com">tiomalandro250@gmail.com</a>
       </div>
     </div>
   </section>
+
+  </main>
 
   <footer>
     <span>© 2026 Leandro Moreira — Feito com ☕ e Linux</span>
