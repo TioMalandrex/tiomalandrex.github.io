@@ -3,9 +3,9 @@
 <html lang="pt-BR">
 <head>
 <script>document.documentElement.classList.add("js")</script>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
-<link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- Primary Meta Tags -->
@@ -43,462 +43,396 @@
 <meta content="#00ff9c" name="msapplication-TileColor"/>
 <meta content="./assets/favicons/ms-icon-144x144.png" name="msapplication-TileImage"/>
 <meta content="#00ff9c" name="theme-color"/>
-<link href="css/styles.css" rel="stylesheet">
-<link href="css/media.css" rel="stylesheet">
+<link href="css/styles.css" rel="stylesheet"/>
 <link href="https://tiomalandrex.github.io/" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Leandro Moreira","url":"https://tiomalandrex.github.io/","sameAs":["https://github.com/tiomalandrex"],"knowsAbout":["Infraestrutura","Automação","Observabilidade","Docker","Linux","Redes","Monitoramento","Grafana","InfluxDB","Zabbix","Mikrotik"]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Pular para o conteúdo</a>
-<div class="container">
 
-  <!-- ======= DESKTOP NAV ======= -->
-  <header id="desktop">
-    <div id="logo">
-      <a href="https://tiomalandrex.github.io">
-        <span class="text-primary">&lt;/</span><span class="link-logo">Leandro Moreira</span><span class="text-primary">&gt;</span>
-      </a>
-    </div>
-    <nav id="menu" aria-label="Menu principal">
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="Leandro Moreira, voltar ao início">
+      <span class="logo-prompt" aria-hidden="true">~/</span><span class="logo-name">leandro</span><span class="logo-cursor" aria-hidden="true">_</span>
+    </a>
+    <button type="button" class="menu-button" id="menuButton" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Menu principal">
       <ul>
         <li><a href="#about">Sobre</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#homelab">Homelab</a></li>
         <li><a href="#gaming">Jogos</a></li>
         <li><a href="#port">Projetos</a></li>
-        <li><a href="#contact">Contato</a></li>
+        <li><a class="nav-cta" href="#contact">Contato</a></li>
       </ul>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <!-- ======= MOBILE NAV ======= -->
-  <header id="mobile">
-    <div class="logo">
-      <span class="text-primary">&lt;/</span><span>Leandro<span class="text-primary">&gt;</span></span>
-    </div>
-    <nav id="menu-mobile" aria-label="Menu principal">
-      <div id="menuToggle">
-        <button type="button" id="menuButton" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-content">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <ul id="menu-content">
-          <li><a href="#about">Sobre</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#homelab">Homelab</a></li>
-          <li><a href="#gaming">Jogos</a></li>
-          <li><a href="#port">Projetos</a></li>
-          <li><a href="#contact">Contato</a></li>
-        </ul>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
 
   <!-- ======= HERO ======= -->
-  <section id="inicio">
-    <div id="apresentation">
-      <span id="type-name" aria-hidden="true"></span>
-      <span class="sr-only">Infraestrutura, automação e observabilidade</span>
-      <h1>Leandro Moreira</h1>
-      <p>Infraestrutura, automação e observabilidade — montando ambientes confiáveis com Linux, Docker, redes e monitoramento. Apaixonado por homelab, self-hosted e servidores de jogos.</p>
-      <div class="hero-actions">
-        <a class="btn-primary" href="#contact">Entrar em Contato</a>
-        <a class="btn-secondary" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver GitHub →</a>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="type-name" aria-hidden="true"></span>
+          <span class="sr-only">Infraestrutura, automação e observabilidade</span>
+        </p>
+        <h1>Leandro Moreira</h1>
+        <p class="hero-lead">Infraestrutura, automação e observabilidade — montando ambientes confiáveis com Linux, Docker, redes e monitoramento. Apaixonado por homelab, self-hosted e servidores de jogos.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Entrar em contato</a>
+          <a class="btn btn-ghost" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver GitHub <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="terminal hero-terminal" aria-hidden="true">
+        <div class="terminal-bar">
+          <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+          <span class="terminal-title">leandro@homelab: ~</span>
+        </div>
+        <pre class="terminal-body"><span class="t-prompt">$</span> whoami
+<span class="t-out">leandro moreira · infra &amp; automação</span>
+
+<span class="t-prompt">$</span> cat foco.txt
+<span class="t-out">linux · docker · redes · monitoramento</span>
+
+<span class="t-prompt">$</span> ls ~/stack
+<span class="t-dir">grafana/</span>  <span class="t-dir">influxdb/</span>  <span class="t-dir">telegraf/</span>
+<span class="t-dir">zabbix/</span>   <span class="t-dir">mikrotik/</span>  <span class="t-dir">game-servers/</span>
+
+<span class="t-prompt">$</span> <span class="t-caret"></span></pre>
       </div>
     </div>
-    <div id="programmer"></div>
   </section>
 
   <!-- ======= ABOUT ======= -->
-  <section id="about">
-    <div class="about-header reveal">
-      <h2>
-        <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
-        Sobre
-      </h2>
-    </div>
-    <div class="about-content">
-      <div id="author-info" class="about-card reveal">
-        <img alt="Foto do Leandro Moreira" id="author" src="assets/avatar_3.webp"/>
-        <h3>Leandro Moreira</h3>
-        <span class="role-tag">Infra &amp; Automação</span>
-        <div id="social-icons">
-          <a href="mailto:tiomalandro250@gmail.com" title="Email">
-            <img alt="Email" class="icon" src="assets/icons/email.svg"/>
-          </a>
-          <a href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank" title="GitHub">
-            <img alt="GitHub" class="icon" src="assets/icons/github.svg"/>
-          </a>
-          <a href="https://t.me/tiomalandro" rel="noopener noreferrer" target="_blank" title="Telegram">
-            <img alt="Telegram" class="icon" src="assets/icons/telegram.svg"/>
-          </a>
-        </div>
-      </div>
-      <div id="right-side" class="reveal">
-        <h2>Conheça um pouco sobre mim</h2>
-        <p>Oi! Eu sou o Leandro. Trabalho com infraestrutura e rotinas de automação, com foco em Linux, Docker, redes e monitoramento. No dia a dia monto stacks reproduzíveis, crio dashboards, acompanho métricas e mantenho ambientes self-hosted confiáveis e documentados.</p>
-        <p>Tenho experiência com ferramentas como Grafana, InfluxDB, Telegraf, Zabbix e Mikrotik. Curto resolver problemas de conectividade, automatizar tarefas com scripts e administrar servidores de jogos para comunidades. Também estou desenvolvendo habilidades em <span class="bg-primary">Desenvolvimento Web</span> com projetos práticos.</p>
-        <p>Tem algo em mente? Fique à vontade para me contactar. 👋</p>
-        <div class="about-stats reveal-stagger">
-          <div class="stat-item">
-            <span class="stat-number">5+</span>
-            <span class="stat-label">Anos com Linux</span>
+  <section class="section" id="about">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index" aria-hidden="true">01</span>
+        <h2>Sobre</h2>
+      </header>
+
+      <div class="about-grid">
+        <aside class="profile-card reveal" id="author-info">
+          <img alt="Foto do Leandro Moreira" class="avatar" src="assets/avatar_3.webp" width="132" height="132"/>
+          <h3>Leandro Moreira</h3>
+          <span class="role-tag">Infra &amp; Automação</span>
+          <div class="social-icons">
+            <a href="mailto:tiomalandro250@gmail.com" aria-label="Email">
+              <img alt="" class="icon" src="assets/icons/email.svg" width="22" height="22"/>
+            </a>
+            <a href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank" aria-label="GitHub">
+              <img alt="" class="icon" src="assets/icons/github.svg" width="22" height="22"/>
+            </a>
+            <a href="https://t.me/tiomalandro" rel="noopener noreferrer" target="_blank" aria-label="Telegram">
+              <img alt="" class="icon" src="assets/icons/telegram.svg" width="22" height="22"/>
+            </a>
           </div>
-          <div class="stat-item">
-            <span class="stat-number">15+</span>
-            <span class="stat-label">Tecnologias</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">7+</span>
-            <span class="stat-label">Projetos</span>
-          </div>
+        </aside>
+
+        <div class="about-text reveal">
+          <h3 class="about-title">Conheça um pouco sobre mim</h3>
+          <p>Oi! Eu sou o Leandro. Trabalho com infraestrutura e rotinas de automação, com foco em Linux, Docker, redes e monitoramento. No dia a dia monto stacks reproduzíveis, crio dashboards, acompanho métricas e mantenho ambientes self-hosted confiáveis e documentados.</p>
+          <p>Tenho experiência com ferramentas como Grafana, InfluxDB, Telegraf, Zabbix e Mikrotik. Curto resolver problemas de conectividade, automatizar tarefas com scripts e administrar servidores de jogos para comunidades. Também estou desenvolvendo habilidades em <strong class="hl">Desenvolvimento Web</strong> com projetos práticos.</p>
+          <p>Tem algo em mente? Fique à vontade para me contactar. 👋</p>
+          <dl class="stats reveal-stagger">
+            <div class="stat"><dt>Anos com Linux</dt><dd>5+</dd></div>
+            <div class="stat"><dt>Tecnologias</dt><dd>15+</dd></div>
+            <div class="stat"><dt>Projetos</dt><dd>7+</dd></div>
+          </dl>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ======= SKILLS ======= -->
-  <section id="skills">
-    <h2 class="reveal">
-      <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
-      Skills
-    </h2>
-    <div id="type-skills" class="reveal-stagger">
-      <div class="skill"><span class="name">Linux</span><img alt="" loading="lazy" src="assets/icons/skills/linux.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Docker</span><img alt="" loading="lazy" src="assets/icons/skills/docker.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Compose</span><img alt="" loading="lazy" src="assets/icons/skills/docker.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Grafana</span><img alt="" loading="lazy" src="assets/icons/skills/grafana.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Zabbix</span><img alt="" loading="lazy" src="assets/icons/skills/zabbix.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Mikrotik</span><img alt="" loading="lazy" src="assets/icons/skills/mikrotik.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">JavaScript</span><img alt="" loading="lazy" src="assets/icons/skills/javascript.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Node.js</span><img alt="" loading="lazy" src="assets/icons/skills/nodejs.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Python</span><img alt="" loading="lazy" src="assets/icons/skills/python.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">HTML5</span><img alt="" loading="lazy" src="assets/icons/skills/html5.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">CSS3</span><img alt="" loading="lazy" src="assets/icons/skills/css3.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">PostgreSQL</span><img alt="" loading="lazy" src="assets/icons/skills/postgresql.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">SQLite</span><img alt="" loading="lazy" src="assets/icons/skills/sqlite.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Discord.js</span><img alt="" loading="lazy" src="assets/icons/skills/discord.svg" width="42" height="42"/></div>
-      <div class="skill"><span class="name">Lua</span><img alt="" loading="lazy" src="assets/icons/skills/lua.svg" width="42" height="42"/></div>
+  <section class="section section-alt" id="skills">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index" aria-hidden="true">02</span>
+        <h2>Skills</h2>
+      </header>
+
+      <div class="skill-groups reveal-stagger">
+        <div class="skill-group">
+          <h3>Infra &amp; redes</h3>
+          <ul class="chips">
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/linux.svg" width="20" height="20"/>Linux</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/docker.svg" width="20" height="20"/>Docker</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/docker.svg" width="20" height="20"/>Compose</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/mikrotik.svg" width="20" height="20"/>Mikrotik</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Observabilidade</h3>
+          <ul class="chips">
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/grafana.svg" width="20" height="20"/>Grafana</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/zabbix.svg" width="20" height="20"/>Zabbix</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Programação</h3>
+          <ul class="chips">
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/javascript.svg" width="20" height="20"/>JavaScript</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/nodejs.svg" width="20" height="20"/>Node.js</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/python.svg" width="20" height="20"/>Python</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/lua.svg" width="20" height="20"/>Lua</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/discord.svg" width="20" height="20"/>Discord.js</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web &amp; dados</h3>
+          <ul class="chips">
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/html5.svg" width="20" height="20"/>HTML5</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/css3.svg" width="20" height="20"/>CSS3</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/postgresql.svg" width="20" height="20"/>PostgreSQL</li>
+            <li class="chip"><img alt="" loading="lazy" src="assets/icons/skills/sqlite.svg" width="20" height="20"/>SQLite</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- ======= HOMELAB ======= -->
-  <section id="homelab">
-    <h2 class="reveal">
-      <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
-      Homelab / Self-hosted
-    </h2>
-    <div id="homelab-wrap" class="reveal-stagger">
-      <div class="homelab-block">
-        <h4>🔭 Observability</h4>
-        <p>Grafana + InfluxDB + Telegraf + SNMP para enxergar rede e serviços em tempo real. Alertas configurados e histórico consistente para troubleshooting rápido.</p>
-      </div>
-      <div class="homelab-block">
-        <h4>🐳 Containers</h4>
-        <p>Stacks em Docker/Compose para serviços internos — ITSM, monitoramento, docs e apps. Ambientes reproduzíveis com foco em manutenção e estabilidade.</p>
-      </div>
-      <div class="homelab-block">
-        <h4>🌐 Networking</h4>
-        <p>Métricas e visibilidade de Mikrotik via SNMP: interfaces, tráfego, latência, disponibilidade e alertas configurados para operação proativa.</p>
-      </div>
-      <div class="homelab-block">
-        <h4>🎮 Game Servers</h4>
-        <p>Ambientes dedicados com configuração, manutenção, backups automatizados e monitoramento básico para uptime. Minecraft, Valheim, Deadside, MTA e mais.</p>
+  <section class="section" id="homelab">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index" aria-hidden="true">03</span>
+        <h2>Homelab / Self-hosted</h2>
+      </header>
+
+      <div class="homelab-grid reveal-stagger">
+        <article class="panel">
+          <p class="panel-path">/observability</p>
+          <h3>🔭 Observability</h3>
+          <p>Grafana + InfluxDB + Telegraf + SNMP para enxergar rede e serviços em tempo real. Alertas configurados e histórico consistente para troubleshooting rápido.</p>
+        </article>
+        <article class="panel">
+          <p class="panel-path">/containers</p>
+          <h3>🐳 Containers</h3>
+          <p>Stacks em Docker/Compose para serviços internos — ITSM, monitoramento, docs e apps. Ambientes reproduzíveis com foco em manutenção e estabilidade.</p>
+        </article>
+        <article class="panel">
+          <p class="panel-path">/networking</p>
+          <h3>🌐 Networking</h3>
+          <p>Métricas e visibilidade de Mikrotik via SNMP: interfaces, tráfego, latência, disponibilidade e alertas configurados para operação proativa.</p>
+        </article>
+        <article class="panel">
+          <p class="panel-path">/game-servers</p>
+          <h3>🎮 Game Servers</h3>
+          <p>Ambientes dedicados com configuração, manutenção, backups automatizados e monitoramento básico para uptime. Minecraft, Valheim, Deadside, MTA e mais.</p>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- ======= GAMING ======= -->
-  <section id="gaming">
-    <h2 class="reveal">
-      <span class="square gaming-square" aria-hidden="true"><span class="square-intern gaming-intern"></span></span>
-      Jogos &amp; Servidores
-    </h2>
-    <p class="gaming-intro reveal">Administro e mantenho servidores dedicados de jogos para comunidades online — com automação, backups e bots Discord para integração total.</p>
+  <section class="section section-alt section-gaming" id="gaming">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index" aria-hidden="true">04</span>
+        <h2>Jogos &amp; Servidores</h2>
+      </header>
+      <p class="section-intro reveal">Administro e mantenho servidores dedicados de jogos para comunidades online — com automação, backups e bots Discord para integração total.</p>
 
-    <div class="gaming-grid reveal-stagger">
-
-      <div class="game-card">
-        <div class="game-card-icon">🦖</div>
-        <div class="game-card-body">
-          <h4>The Isle Evrima</h4>
-          <p>Servidor dedicado com bot Discord integrado via RCON — armazenamento de dinos, trocador de skins, economia e estatísticas de jogadores.</p>
-          <div class="game-tags">
-            <span class="game-tag">Servidor Dedicado</span>
-            <span class="game-tag">Discord Bot</span>
-            <span class="game-tag">RCON</span>
+      <div class="game-grid reveal-stagger">
+        <article class="game-card">
+          <div class="game-icon" aria-hidden="true">🦖</div>
+          <div class="game-body">
+            <h3>The Isle Evrima</h3>
+            <p>Servidor dedicado com bot Discord integrado via RCON — armazenamento de dinos, trocador de skins, economia e estatísticas de jogadores.</p>
+            <ul class="tags"><li>Servidor Dedicado</li><li>Discord Bot</li><li>RCON</li></ul>
           </div>
-        </div>
-      </div>
-
-      <div class="game-card">
-        <div class="game-card-icon">🧟</div>
-        <div class="game-card-body">
-          <h4>Deadside</h4>
-          <p>Servidor dedicado com bot Discord para gerenciamento e interação em tempo real — automação de tarefas administrativas e comunicação entre plataformas.</p>
-          <div class="game-tags">
-            <span class="game-tag">Servidor Dedicado</span>
-            <span class="game-tag">Discord Bot</span>
-            <span class="game-tag">Python</span>
+        </article>
+        <article class="game-card">
+          <div class="game-icon" aria-hidden="true">🧟</div>
+          <div class="game-body">
+            <h3>Deadside</h3>
+            <p>Servidor dedicado com bot Discord para gerenciamento e interação em tempo real — automação de tarefas administrativas e comunicação entre plataformas.</p>
+            <ul class="tags"><li>Servidor Dedicado</li><li>Discord Bot</li><li>Python</li></ul>
           </div>
-        </div>
-      </div>
-
-      <div class="game-card">
-        <div class="game-card-icon">⛏️</div>
-        <div class="game-card-body">
-          <h4>Minecraft</h4>
-          <p>Servidor Java/Bedrock com plugins customizados, backups automatizados, monitoramento de performance e configurações de redes multijogador.</p>
-          <div class="game-tags">
-            <span class="game-tag">Java Edition</span>
-            <span class="game-tag">Plugins</span>
-            <span class="game-tag">Automation</span>
+        </article>
+        <article class="game-card">
+          <div class="game-icon" aria-hidden="true">⛏️</div>
+          <div class="game-body">
+            <h3>Minecraft</h3>
+            <p>Servidor Java/Bedrock com plugins customizados, backups automatizados, monitoramento de performance e configurações de redes multijogador.</p>
+            <ul class="tags"><li>Java Edition</li><li>Plugins</li><li>Automation</li></ul>
           </div>
-        </div>
-      </div>
-
-      <div class="game-card">
-        <div class="game-card-icon">🪓</div>
-        <div class="game-card-body">
-          <h4>Valheim</h4>
-          <p>Servidor dedicado com mods, backups programados e monitoramento de uptime para comunidade. Deploy via Docker para fácil manutenção.</p>
-          <div class="game-tags">
-            <span class="game-tag">Servidor Dedicado</span>
-            <span class="game-tag">Docker</span>
-            <span class="game-tag">Mods</span>
+        </article>
+        <article class="game-card">
+          <div class="game-icon" aria-hidden="true">🪓</div>
+          <div class="game-body">
+            <h3>Valheim</h3>
+            <p>Servidor dedicado com mods, backups programados e monitoramento de uptime para comunidade. Deploy via Docker para fácil manutenção.</p>
+            <ul class="tags"><li>Servidor Dedicado</li><li>Docker</li><li>Mods</li></ul>
           </div>
-        </div>
-      </div>
-
-      <div class="game-card">
-        <div class="game-card-icon">🚗</div>
-        <div class="game-card-body">
-          <h4>MTA San Andreas</h4>
-          <p>Servidor MTA com scripts Lua customizados, administração de banco de dados de jogadores e automação de eventos e sistemas de jogo.</p>
-          <div class="game-tags">
-            <span class="game-tag">MTA</span>
-            <span class="game-tag">Lua</span>
-            <span class="game-tag">Scripts</span>
+        </article>
+        <article class="game-card">
+          <div class="game-icon" aria-hidden="true">🚗</div>
+          <div class="game-body">
+            <h3>MTA San Andreas</h3>
+            <p>Servidor MTA com scripts Lua customizados, administração de banco de dados de jogadores e automação de eventos e sistemas de jogo.</p>
+            <ul class="tags"><li>MTA</li><li>Lua</li><li>Scripts</li></ul>
           </div>
-        </div>
-      </div>
-
-      <div class="game-card game-card-stack">
-        <div class="game-card-icon">🛠️</div>
-        <div class="game-card-body">
-          <h4>Stack de Gerenciamento</h4>
-          <p>Infraestrutura completa para game servers: backups automáticos, monitoramento de uptime, bots Discord para controle remoto e scripts de automação.</p>
-          <div class="game-tags">
-            <span class="game-tag">Linux</span>
-            <span class="game-tag">Docker</span>
-            <span class="game-tag">Node.js</span>
-            <span class="game-tag">Discord.js</span>
+        </article>
+        <article class="game-card game-card-stack">
+          <div class="game-icon" aria-hidden="true">🛠️</div>
+          <div class="game-body">
+            <h3>Stack de Gerenciamento</h3>
+            <p>Infraestrutura completa para game servers: backups automáticos, monitoramento de uptime, bots Discord para controle remoto e scripts de automação.</p>
+            <ul class="tags"><li>Linux</li><li>Docker</li><li>Node.js</li><li>Discord.js</li></ul>
           </div>
-        </div>
+        </article>
       </div>
-
     </div>
   </section>
 
   <!-- ======= PORTFOLIO ======= -->
-  <section id="port">
-    <h2 class="reveal">
-      <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
-      Portfolio
-    </h2>
-    <div id="jobs" class="reveal-stagger">
+  <section class="section" id="port">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index" aria-hidden="true">05</span>
+        <h2>Projetos</h2>
+      </header>
 
-      <div class="job">
-        <div class="first">
-          <img alt="Observability Stack" loading="lazy" src="assets/projetos/observability-stack/observability-stack.svg"/>
-          <div class="text">
-            <h4>Observability Stack</h4>
-            <p>Dashboards e métricas para serviços e rede (Grafana + InfluxDB + Telegraf/SNMP).</p>
+      <div class="project-grid reveal-stagger" id="jobs">
+        <article class="project project-featured">
+          <div class="project-media">
+            <img alt="" loading="lazy" src="assets/projetos/bot-the-isle-evrima/bot-the-isle-evrima.svg" width="960" height="540"/>
           </div>
-        </div>
-        <div class="second">
-          <div class="text">
-            <h4>Homelab — Observability Stack</h4>
-            <p>Stack de observabilidade focada em confiabilidade: coleta de métricas, alertas e visualização para serviços e rede, com histórico consistente e troubleshooting rápido.</p>
-            <div class="techs">
-              <span class="tech">Docker</span><span class="tech">Grafana</span><span class="tech">InfluxDB</span><span class="tech">Telegraf</span><span class="tech">SNMP</span>
-            </div>
-            <div class="btn-access">
-              <a class="access-button" aria-label="Ver Observability Stack no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="job">
-        <div class="first">
-          <img alt="Mikrotik Monitoring" loading="lazy" src="assets/projetos/mikrotik-monitoring/mikrotik-monitoring.svg"/>
-          <div class="text">
-            <h4>Mikrotik Monitoring</h4>
-            <p>Monitoramento de RouterOS com métricas úteis e visão de tráfego em tempo real.</p>
-          </div>
-        </div>
-        <div class="second">
-          <div class="text">
-            <h4>Networking — Mikrotik Monitoring</h4>
-            <p>Coleta de métricas do Mikrotik via SNMP/Telegraf, com dashboards orientados a operação: interfaces, latência, disponibilidade e consumo de banda.</p>
-            <div class="techs">
-              <span class="tech">Mikrotik</span><span class="tech">SNMP</span><span class="tech">Telegraf</span><span class="tech">Grafana</span>
-            </div>
-            <div class="btn-access">
-              <a class="access-button" aria-label="Ver Mikrotik Monitoring no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="job">
-        <div class="first">
-          <img alt="Zabbix + PostgreSQL" loading="lazy" src="assets/projetos/zabbix-postgres/zabbix-postgres.svg"/>
-          <div class="text">
-            <h4>Zabbix + PostgreSQL</h4>
-            <p>Deploy e ajustes de monitoramento enterprise com banco PostgreSQL.</p>
-          </div>
-        </div>
-        <div class="second">
-          <div class="text">
-            <h4>Monitoring — Zabbix + PostgreSQL</h4>
-            <p>Ambiente de monitoramento com Zabbix e PostgreSQL, pensando em manutenção, backups e clareza de operação para times de infraestrutura.</p>
-            <div class="techs">
-              <span class="tech">Zabbix</span><span class="tech">PostgreSQL</span><span class="tech">Docker</span><span class="tech">Linux</span>
-            </div>
-            <div class="btn-access">
-              <a class="access-button" aria-label="Ver Zabbix + PostgreSQL no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="job">
-        <div class="first">
-          <img alt="GLPI in Docker" loading="lazy" src="assets/projetos/glpi-docker/glpi-docker.svg"/>
-          <div class="text">
-            <h4>GLPI in Docker</h4>
-            <p>ITSM e inventário em container — deploy, configuração e manutenção.</p>
-          </div>
-        </div>
-        <div class="second">
-          <div class="text">
-            <h4>ITSM — GLPI (Docker)</h4>
-            <p>Configuração de GLPI em Docker para centralizar chamados e inventário de ativos, com foco em estabilidade e replicabilidade do ambiente.</p>
-            <div class="techs">
-              <span class="tech">Docker</span><span class="tech">GLPI</span><span class="tech">Linux</span>
-            </div>
-            <div class="btn-access">
-              <a class="access-button" aria-label="Ver GLPI in Docker no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="job">
-        <div class="first">
-          <img alt="Game Servers" loading="lazy" src="assets/projetos/game-servers/game-servers.svg"/>
-          <div class="text">
-            <h4>Game Servers</h4>
-            <p>Servidores dedicados e automação para comunidades (Minecraft, Valheim, Deadside, MTA).</p>
-          </div>
-        </div>
-        <div class="second">
-          <div class="text">
-            <h4>Community — Game Servers</h4>
-            <p>Configuração, manutenção e automação de servidores dedicados de jogos, com backups, otimizações de performance e monitoramento de uptime.</p>
-            <div class="techs">
-              <span class="tech">Linux</span><span class="tech">Docker</span><span class="tech">Automation</span><span class="tech">Lua</span>
-            </div>
-            <div class="btn-access">
-              <a class="access-button" aria-label="Ver Game Servers no GitHub" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="job">
-        <div class="first">
-          <img alt="Bot The Isle Evrima" loading="lazy" src="assets/projetos/bot-the-isle-evrima/bot-the-isle-evrima.svg"/>
-          <div class="text">
-            <h4>Bot — The Isle Evrima</h4>
-            <p>Bot Discord completo com RCON, economy, armazenamento de dinos e interface web.</p>
-          </div>
-        </div>
-        <div class="second">
-          <div class="text">
-            <h4>Discord Bot — The Isle Evrima</h4>
+          <div class="project-body">
+            <p class="project-label">Discord Bot<span class="badge">Repositório</span></p>
+            <h3>Bot — The Isle Evrima</h3>
             <p>Bot com integração entre servidor de jogo, Discord e interface web. Inclui armazenamento de dinossauros, trocador de skins, economia, estatísticas e controle via RCON.</p>
-            <div class="techs">
-              <span class="tech">Node.js</span><span class="tech">Discord.js</span><span class="tech">SQLite</span><span class="tech">Express</span>
-            </div>
-            <div class="btn-access">
-              <a class="access-button" aria-label="Ver Bot — The Isle Evrima no GitHub" href="https://github.com/TioMalandrex/Bot-The-Isle-Evrima" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
-            </div>
+            <ul class="tags"><li>Node.js</li><li>Discord.js</li><li>SQLite</li><li>Express</li></ul>
+            <a class="project-link" href="https://github.com/TioMalandrex/Bot-The-Isle-Evrima" rel="noopener noreferrer" target="_blank" aria-label="Ver repositório: Bot — The Isle Evrima">Ver repositório <span aria-hidden="true">→</span></a>
           </div>
-        </div>
-      </div>
-
-      <div class="job">
-        <div class="first">
-          <img alt="Deadside Discord Bot" loading="lazy" src="assets/projetos/deadside-discord-bot/deadside-discord-bot.svg"/>
-          <div class="text">
-            <h4>Deadside Discord Bot</h4>
-            <p>Bot Discord para gerenciamento de servidor Deadside e interação com jogadores.</p>
+        </article>
+        <article class="project project-featured">
+          <div class="project-media">
+            <img alt="" loading="lazy" src="assets/projetos/deadside-discord-bot/deadside-discord-bot.svg" width="960" height="540"/>
           </div>
-        </div>
-        <div class="second">
-          <div class="text">
-            <h4>Discord Bot — Deadside</h4>
+          <div class="project-body">
+            <p class="project-label">Discord Bot<span class="badge">Repositório</span></p>
+            <h3>Deadside Discord Bot</h3>
             <p>Bot para gerenciamento e interação em servidor de jogo Deadside via Discord, com automação de tarefas e comunicação entre plataformas em tempo real.</p>
-            <div class="techs">
-              <span class="tech">Python</span><span class="tech">discord.py</span><span class="tech">Discord</span>
-            </div>
-            <div class="btn-access">
-              <a class="access-button" aria-label="Ver Deadside Discord Bot no GitHub" href="https://github.com/TioMalandrex/deadside-discord-bot" rel="noopener noreferrer" target="_blank">Ver no GitHub</a>
-            </div>
+            <ul class="tags"><li>Python</li><li>discord.py</li><li>Discord</li></ul>
+            <a class="project-link" href="https://github.com/TioMalandrex/deadside-discord-bot" rel="noopener noreferrer" target="_blank" aria-label="Ver repositório: Deadside Discord Bot">Ver repositório <span aria-hidden="true">→</span></a>
           </div>
-        </div>
+        </article>
+        <article class="project">
+          <div class="project-media">
+            <img alt="" loading="lazy" src="assets/projetos/observability-stack/observability-stack.svg" width="960" height="540"/>
+          </div>
+          <div class="project-body">
+            <p class="project-label">Homelab</p>
+            <h3>Observability Stack</h3>
+            <p>Stack de observabilidade focada em confiabilidade: coleta de métricas, alertas e visualização para serviços e rede, com histórico consistente e troubleshooting rápido.</p>
+            <ul class="tags"><li>Docker</li><li>Grafana</li><li>InfluxDB</li><li>Telegraf</li><li>SNMP</li></ul>
+            <a class="project-link" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank" aria-label="Ver GitHub: Observability Stack">Ver GitHub <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-media">
+            <img alt="" loading="lazy" src="assets/projetos/mikrotik-monitoring/mikrotik-monitoring.svg" width="960" height="540"/>
+          </div>
+          <div class="project-body">
+            <p class="project-label">Networking</p>
+            <h3>Mikrotik Monitoring</h3>
+            <p>Coleta de métricas do Mikrotik via SNMP/Telegraf, com dashboards orientados a operação: interfaces, latência, disponibilidade e consumo de banda.</p>
+            <ul class="tags"><li>Mikrotik</li><li>SNMP</li><li>Telegraf</li><li>Grafana</li></ul>
+            <a class="project-link" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank" aria-label="Ver GitHub: Mikrotik Monitoring">Ver GitHub <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-media">
+            <img alt="" loading="lazy" src="assets/projetos/zabbix-postgres/zabbix-postgres.svg" width="960" height="540"/>
+          </div>
+          <div class="project-body">
+            <p class="project-label">Monitoring</p>
+            <h3>Zabbix + PostgreSQL</h3>
+            <p>Ambiente de monitoramento com Zabbix e PostgreSQL, pensando em manutenção, backups e clareza de operação para times de infraestrutura.</p>
+            <ul class="tags"><li>Zabbix</li><li>PostgreSQL</li><li>Docker</li><li>Linux</li></ul>
+            <a class="project-link" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank" aria-label="Ver GitHub: Zabbix + PostgreSQL">Ver GitHub <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-media">
+            <img alt="" loading="lazy" src="assets/projetos/glpi-docker/glpi-docker.svg" width="960" height="540"/>
+          </div>
+          <div class="project-body">
+            <p class="project-label">ITSM</p>
+            <h3>GLPI in Docker</h3>
+            <p>Configuração de GLPI em Docker para centralizar chamados e inventário de ativos, com foco em estabilidade e replicabilidade do ambiente.</p>
+            <ul class="tags"><li>Docker</li><li>GLPI</li><li>Linux</li></ul>
+            <a class="project-link" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank" aria-label="Ver GitHub: GLPI in Docker">Ver GitHub <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-media">
+            <img alt="" loading="lazy" src="assets/projetos/game-servers/game-servers.svg" width="960" height="540"/>
+          </div>
+          <div class="project-body">
+            <p class="project-label">Community</p>
+            <h3>Game Servers</h3>
+            <p>Configuração, manutenção e automação de servidores dedicados de jogos, com backups, otimizações de performance e monitoramento de uptime.</p>
+            <ul class="tags"><li>Linux</li><li>Docker</li><li>Automation</li><li>Lua</li></ul>
+            <a class="project-link" href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank" aria-label="Ver GitHub: Game Servers">Ver GitHub <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
       </div>
-
     </div>
   </section>
 
   <!-- ======= CONTACT ======= -->
-  <section id="contact">
-    <h2 class="reveal">
-      <span class="square" aria-hidden="true"><span class="square-intern"></span></span>
-      Contato
-    </h2>
-    <p class="reveal">Sinta-se à vontade para entrar em contato comigo. Estou disponível para conversar sobre projetos, colaborações e oportunidades.</p>
-    <div class="info-contact reveal-stagger">
-      <div class="type-contact">
-        <img alt="" width="26" height="26" src="assets/icons/telegram.svg"/>
-        <a href="https://t.me/tiomalandro" rel="noopener noreferrer" target="_blank">@tiomalandro</a>
-      </div>
-      <div class="type-contact">
-        <img alt="" width="26" height="26" src="assets/icons/github.svg"/>
-        <a href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">github.com/tiomalandrex</a>
-      </div>
-      <div class="type-contact">
-        <img alt="" width="26" height="26" src="assets/icons/email.svg"/>
-        <a href="mailto:tiomalandro250@gmail.com">tiomalandro250@gmail.com</a>
+  <section class="section section-contact" id="contact">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <span class="section-index" aria-hidden="true">06</span>
+        <h2>Vamos conversar?</h2>
+        <p>Sinta-se à vontade para entrar em contato comigo. Estou disponível para conversar sobre projetos, colaborações e oportunidades.</p>
+        <a class="btn btn-primary btn-lg" href="mailto:tiomalandro250@gmail.com">Enviar e-mail</a>
+        <ul class="contact-links">
+          <li>
+            <a href="https://t.me/tiomalandro" rel="noopener noreferrer" target="_blank">
+              <img alt="" width="20" height="20" src="assets/icons/telegram.svg"/>
+              <span><span class="contact-label">Telegram</span>@tiomalandro</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/tiomalandrex" rel="noopener noreferrer" target="_blank">
+              <img alt="" width="20" height="20" src="assets/icons/github.svg"/>
+              <span><span class="contact-label">GitHub</span>github.com/tiomalandrex</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:tiomalandro250@gmail.com">
+              <img alt="" width="20" height="20" src="assets/icons/email.svg"/>
+              <span><span class="contact-label">E-mail</span>tiomalandro250@gmail.com</span>
+            </a>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
-  </main>
+</main>
 
-  <footer>
-    <span>© 2026 Leandro Moreira — Feito com ☕ e Linux</span>
-  </footer>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="year">2026</span> Leandro Moreira — Feito com ☕ e Linux</span>
+    <a href="#top">Voltar ao topo ↑</a>
+  </div>
+</footer>
 
-  <script defer src="./js/index.js"></script>
-</div>
+<script defer src="./js/index.js"></script>
 </body>
 </html>

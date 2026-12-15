@@ -9,51 +9,78 @@ function typeWriter(elementID, text) {
     return;
   }
   let i = 0;
-  function write() {
+  (function write() {
     if (i < text.length) {
-      el.textContent += text.charAt(i);
-      i++;
-      setTimeout(write, 45);
+      el.textContent += text.charAt(i++);
+      setTimeout(write, 40);
     }
-  }
-  write();
+  })();
 }
 
 /* ---- Mobile menu ---- */
 function initMobileMenu() {
-  const toggle = document.getElementById("menuToggle");
+  const header = document.querySelector(".site-header");
   const button = document.getElementById("menuButton");
-  if (!toggle || !button) return;
+  if (!header || !button) return;
 
   function setOpen(open) {
-    toggle.classList.toggle("open", open);
+    header.classList.toggle("menu-open", open);
     button.setAttribute("aria-expanded", String(open));
     button.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
   }
 
-  button.addEventListener("click", () => setOpen(!toggle.classList.contains("open")));
+  button.addEventListener("click", () => setOpen(!header.classList.contains("menu-open")));
 
-  document.querySelectorAll("#menu-content a").forEach((link) => {
+  document.querySelectorAll("#site-nav a").forEach((link) => {
     link.addEventListener("click", () => setOpen(false));
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && toggle.classList.contains("open")) {
+    if (e.key === "Escape" && header.classList.contains("menu-open")) {
       setOpen(false);
       button.focus();
     }
   });
+
+  document.addEventListener("click", (e) => {
+    if (header.classList.contains("menu-open") && !header.contains(e.target)) setOpen(false);
+  });
 }
 
-/* ---- Sticky header shadow ---- */
-const desktopHeader = document.getElementById("desktop");
-if (desktopHeader) {
-  window.addEventListener("scroll", () => {
-    desktopHeader.classList.toggle("scrolled", window.scrollY > 10);
-  }, { passive: true });
+/* ---- Header border on scroll ---- */
+function initHeaderScroll() {
+  const header = document.querySelector(".site-header");
+  if (!header) return;
+  const update = () => header.classList.toggle("scrolled", window.scrollY > 8);
+  update();
+  window.addEventListener("scroll", update, { passive: true });
 }
 
-/* ---- Scroll reveal (IntersectionObserver) ---- */
+/* ---- Highlight the nav link of the section on screen ---- */
+function initActiveNav() {
+  if (!("IntersectionObserver" in window)) return;
+  const links = new Map();
+  document.querySelectorAll('#site-nav a[href^="#"]').forEach((a) => {
+    links.set(a.getAttribute("href").slice(1), a);
+  });
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        links.forEach((a) => a.classList.remove("active"));
+        const link = links.get(entry.target.id);
+        if (link) link.classList.add("active");
+      });
+    },
+    { rootMargin: "-45% 0px -50% 0px" }
+  );
+  links.forEach((_, id) => {
+    const section = document.getElementById(id);
+    if (section) observer.observe(section);
+  });
+}
+
+/* ---- Scroll reveal ---- */
 function initReveal() {
   const targets = document.querySelectorAll(".reveal, .reveal-stagger");
   if (reduceMotion || !("IntersectionObserver" in window)) {
@@ -66,18 +93,24 @@ function initReveal() {
         if (entry.isIntersecting) {
           entry.target.classList.add("visible");
           observer.unobserve(entry.target);
+          if (entry.target.classList.contains("reveal-stagger")) {
+            setTimeout(() => entry.target.classList.add("done"), 1000);
+          }
         }
       });
     },
-    // Trigger when at least 12% of the element is visible and 40px past viewport edge
-    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
   );
   targets.forEach((el) => observer.observe(el));
 }
 
 /* ---- Init ---- */
 document.addEventListener("DOMContentLoaded", () => {
-  typeWriter("type-name", "INFRAESTRUTURA • AUTOMAÇÃO • OBSERVABILIDADE");
+  typeWriter("type-name", "Infraestrutura • Automação • Observabilidade");
   initMobileMenu();
+  initHeaderScroll();
+  initActiveNav();
   initReveal();
+  const year = document.getElementById("year");
+  if (year) year.textContent = String(new Date().getFullYear());
 });
